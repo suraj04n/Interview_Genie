@@ -11,7 +11,7 @@ const monaSans = Mona_Sans({
 
 
 export const metadata: Metadata = {
-  title: "PrepWise",
+  title: "Interview Genie",
   description: "An AI Powered Interview Platform.",
 };
 
