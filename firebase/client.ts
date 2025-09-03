@@ -1,21 +1,23 @@
-// Import the functions you need from the SDKs you need
-import { initializeApp } from "firebase/app";
-import { getAnalytics } from "firebase/analytics";
+import { initializeApp,getApp,getApps } from "firebase/app";
+import { getAuth } from "firebase/auth";
+import { getFirestore } from "firebase/firestore";
 // TODO: Add SDKs for Firebase products that you want to use
 // https://firebase.google.com/docs/web/setup#available-libraries
 
 // Your web app's Firebase configuration
 // For Firebase JS SDK v7.20.0 and later, measurementId is optional
 const firebaseConfig = {
-  apiKey: "AIzaSyBB5k_NljoI6kK9zFt6vgaCL17x_iYLPxc",
-  authDomain: "ai-interview-c505f.firebaseapp.com",
-  projectId: "ai-interview-c505f",
-  storageBucket: "ai-interview-c505f.firebasestorage.app",
-  messagingSenderId: "841510775856",
-  appId: "1:841510775856:web:b65488a1160b0b55a311f5",
-  measurementId: "G-9E4DX67XNS"
+  apiKey: "AIzaSyDTxG-F8xV0FQqwEB4TYz13-sDdGmKOqd0",
+  authDomain: "interviewgenie-53901.firebaseapp.com",
+  projectId: "interviewgenie-53901",
+  storageBucket: "interviewgenie-53901.firebasestorage.app",
+  messagingSenderId: "630262928989",
+  appId: "1:630262928989:web:8f1ed028bd844d1e4b5fb4",
+  measurementId: "G-4QYFW41Y0C"
 };
 
 // Initialize Firebase
-const app = initializeApp(firebaseConfig);
-const analytics = getAnalytics(app);
+const app = !getApps().length ? initializeApp(firebaseConfig) : getApp();
+
+export const auth = getAuth(app);
+export const db = getFirestore(app);
